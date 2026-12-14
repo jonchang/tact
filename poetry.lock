@@ -1250,14 +1250,14 @@ testing = ["coverage", "pytest", "pytest-benchmark"]
 
 [[package]]
 name = "portion"
-version = "2.6.3"
+version = "2.6.4"
 description = "Python data structure and operations for intervals"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "portion-2.6.3-py3-none-any.whl", hash = "sha256:9f5a26de92ff1241c7ba7ab23da0b544e67308187100681512871a50d6d206f1"},
-    {file = "portion-2.6.3.tar.gz", hash = "sha256:4dd6a68bb1cd7a553d9b1f556818708b973c4a8855244e0af79e2586bba5794e"},
+    {file = "portion-2.6.4-py3-none-any.whl", hash = "sha256:f1705ec83e214fd059218251cf31e0203f2e9b5fe3dbb123092b0af31a7f6ed0"},
+    {file = "portion-2.6.4.tar.gz", hash = "sha256:410996f1f09e80c02e5e8105d0753d5d65e787b4fd6b827f6950dcd05ea94908"},
 ]
 
 [package.dependencies]
@@ -1767,4 +1767,4 @@ dev = ["hypothesis", "mkdocs", "mkdocs-git-revision-date-localized-plugin", "mkd
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12"
-content-hash = "8b8b79fde09fa04525363d157f9f3c7dc0d5465551b2061e9e9a39db0746997c"
+content-hash = "a659710a291d7d941e461246e194dcdfa28d008c33f1246664e9014aa86b9054"
